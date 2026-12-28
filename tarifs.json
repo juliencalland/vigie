@@ -1,9 +1,24 @@
 {
  "v": 1,
  "source": "https://platform.claude.com/docs/en/about-claude/pricing.md",
- "verifie": "2026-10-19T10:48:49.626Z",
+ "verifie": "2026-12-28T19:44:07.785Z",
  "recherchePour1000": 10,
  "modeles": {
+  "Claude Fable 5.2": {
+   "entree": 8,
+   "sortie": 40,
+   "cacheLecture": 0.2,
+   "cacheEcriture1h": 16,
+   "cacheEcriture5m": 10
+  },
+  "Claude Mythos 5.2": {
+   "entree": 8,
+   "sortie": 40,
+   "cacheLecture": 0.2,
+   "cacheEcriture1h": 16,
+   "cacheEcriture5m": 10,
+   "restreint": true
+  },
   "Claude Fable 5.1": {
    "entree": 10,
    "sortie": 50,
@@ -33,6 +48,13 @@
    "cacheEcriture1h": 20,
    "cacheEcriture5m": 12.5,
    "restreint": true
+  },
+  "Claude Opus 5.6": {
+   "entree": 4,
+   "sortie": 20,
+   "cacheLecture": 0.2,
+   "cacheEcriture1h": 8,
+   "cacheEcriture5m": 5
   },
   "Claude Opus 5.5": {
    "entree": 4,
@@ -92,6 +114,13 @@
    "cacheEcriture5m": 18.75,
    "retire": true
   },
+  "Claude Sonnet 5.6": {
+   "entree": 2,
+   "sortie": 10,
+   "cacheLecture": 0.1,
+   "cacheEcriture1h": 4,
+   "cacheEcriture5m": 2.5
+  },
   "Claude Sonnet 5.5": {
    "entree": 2,
    "sortie": 10,
@@ -118,7 +147,8 @@
    "sortie": 15,
    "cacheLecture": 0.3,
    "cacheEcriture1h": 6,
-   "cacheEcriture5m": 3.75
+   "cacheEcriture5m": 3.75,
+   "retire": true
   },
   "Claude Sonnet 4": {
    "entree": 3,
@@ -146,14 +176,6 @@
    "cacheLecture": 0.1,
    "cacheEcriture1h": 2,
    "cacheEcriture5m": 1.25
-  },
-  "Claude Haiku 3.5": {
-   "entree": 0.8,
-   "sortie": 4,
-   "cacheLecture": 0.08,
-   "cacheEcriture1h": 1.6,
-   "cacheEcriture5m": 1,
-   "retire": true
   }
  }
 }
