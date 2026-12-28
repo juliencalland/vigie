@@ -55,7 +55,7 @@ function analyser(md) {
     if (palier) x.palier = palier;
     modeles[nom] = x;
   });
-  const mr = /\$\s*([0-9]+(?:\.[0-9]+)?)\s*per\s*1,000\s*searches/i.exec(md);
+  const mr = /\$\s*([0-9]+(?:\.[0-9]+)?)\s*(?:USD\s*)?per\s*1,000\s*searches/i.exec(md); // « $10 per » ou « $10 USD per »
   return { modeles, recherchePour1000: mr ? Number(mr[1]) : null };
 }
 
